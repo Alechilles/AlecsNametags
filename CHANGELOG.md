@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+Supports Hytale 0.7 and Hytale 0.8 (Update 8). Requires Alec's Tamework `>=4.0.0 <7.0.0`: Tamework 5.x on Hytale 0.7, Tamework 6.x on Hytale 0.8. Hytale 0.5 and 0.6 are no longer supported.
+
 ## 1.3.1 - Hytale 0.7 Compatibility Hotfix - 2026-10-13
 
 ### Changed
