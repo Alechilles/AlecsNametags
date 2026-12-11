@@ -22,7 +22,7 @@ The Nametag is the core item in Alec's Nametags. It opens a naming prompt for el
 - NPC must be **tamed**.
 - NPC must be **owned by you**, but unowned tamed NPCs are also allowed.
 - Existing names can be replaced.
-- Allowed characters: **letters, numbers, spaces**.
+- Allowed characters: **letters, numbers, spaces, apostrophes, hyphens, and periods**.
 - Name length: **1 to 24 characters**.
 - Leading/trailing whitespace is trimmed.
 - Item is consumed on use.

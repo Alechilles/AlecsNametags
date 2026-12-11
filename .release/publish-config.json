@@ -2,7 +2,7 @@
   "modName": "Alec's Nametags!",
   "repository": "Alechilles/AlecsNametags",
   "packaging": "zip",
-  "artifactNameTemplate": "Alec's Nametags! v{version}.zip",
+  "artifactNameTemplate": "Alecs-Nametags-v{version}.zip",
   "versionSource": "manifest",
   "versionFile": "manifest.json",
   "requiresTameworkDependency": true,

@@ -27,7 +27,7 @@ A lightweight mod that adds a craftable nametag item for naming companions using
   - requires the NPC to be tamed
   - requires ownership, but also allows unowned tamed NPCs
   - allows renaming and replaces existing names
-  - supports letters, numbers, and spaces
+  - supports letters, numbers, spaces, apostrophes, hyphens, and periods
 
 ## Usage
 1. Craft at a **Farmer's Workbench** (or the **Animal Husbandry Workbench** when Alec's Animal Husbandry is installed)

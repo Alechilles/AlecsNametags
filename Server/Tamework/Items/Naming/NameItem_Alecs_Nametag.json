@@ -10,7 +10,7 @@
     "AllowRename": true,
     "MinLength": 1,
     "MaxLength": 24,
-    "AllowedChars": "LettersNumbersSpaces",
+    "AllowedChars": "Regex:^[\\p{L}\\p{N} '’.\\-]+$",
     "RandomNamesId": "TwNamesDefault",
     "TrimWhitespace": true,
     "ReplaceExisting": true,
